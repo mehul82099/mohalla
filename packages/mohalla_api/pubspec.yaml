@@ -1,0 +1,14 @@
+name: mohalla_api
+description: Shared API client, theme and screens for the Mohalla shop, rider and customer apps.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.0

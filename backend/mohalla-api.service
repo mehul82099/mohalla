@@ -1,0 +1,24 @@
+[Unit]
+Description=Mohalla API (milestone 1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/mohalla/backend
+Environment=MOHALLA_DB=/opt/avatar-data/mohalla/mohalla.db
+Environment=MOHALLA_HOST=127.0.0.1
+Environment=MOHALLA_PORT=8098
+ExecStart=/opt/mohalla/backend/run.sh
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=/opt/avatar-data/mohalla
+
+[Install]
+WantedBy=multi-user.target

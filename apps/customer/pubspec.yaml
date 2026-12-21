@@ -1,0 +1,17 @@
+name: mohalla_customer
+description: Mohalla Customer - the buyer app.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  mohalla_api:
+    path: ../../packages/mohalla_api
+
+flutter:
+  uses-material-design: true
