@@ -6,7 +6,7 @@ import 'dart:convert';
 /// `flutter build apk --dart-define=MOHALLA_API_BASE=https://example/api`.
 const String kApiBaseUrl = String.fromEnvironment(
   'MOHALLA_API_BASE',
-  defaultValue: 'https://restrocontrol.new.tg/mohalla-api',
+  defaultValue: 'https://mohalla.cc.cd',
 );
 
 /// The three account types this milestone supports.

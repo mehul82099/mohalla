@@ -59,10 +59,10 @@ Endpoints:
 
 ### Where it is hosted
 
-Milestone 1 runs on the existing Oracle VM as a container behind the Caddy edge
-that already serves this domain, on its own database, with the route
-`/mohalla-api` added to the edge config. Nothing else on that server was
-changed. Build and deploy steps: `backend/deploy.md`.
+Milestone 1 runs on the existing Oracle VM as a container with its own
+database, answering on its own hostname, `mohalla.cc.cd`. The domain is a free
+subdomain, the certificate is Let's Encrypt, and the API is not served from any
+other project's domain. Build and deploy steps: `backend/deploy.md`.
 
 ### Running the backend locally
 
@@ -91,7 +91,7 @@ flutter pub get
 flutter build apk --release
 ```
 
-The apps talk to `https://restrocontrol.new.tg/mohalla-api` by default. Point
+The apps talk to `https://mohalla.cc.cd` by default. Point
 them somewhere else at build time:
 
 ```bash

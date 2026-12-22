@@ -86,7 +86,7 @@ jobs:
         working-directory: apps/${{ matrix.app }}
         run: |
           flutter build apk --release \
-            --dart-define=MOHALLA_API_BASE=${{ vars.MOHALLA_API_BASE || 'https://restrocontrol.new.tg/mohalla-api' }}
+            --dart-define=MOHALLA_API_BASE=${{ vars.MOHALLA_API_BASE || 'https://mohalla.cc.cd' }}
 
       - name: Show the APK
         working-directory: apps/${{ matrix.app }}
@@ -129,6 +129,6 @@ jobs:
 
             These are debug-signed sideload builds, not Play Store releases.
             They talk to the milestone 1 backend at
-            https://restrocontrol.new.tg/mohalla-api
+            https://mohalla.cc.cd
           files: out/*.apk
           fail_on_unmatched_files: true
